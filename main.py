@@ -115,6 +115,7 @@ def cover_size(n, adj):
 
 
 def solve_text(text):
+    """Parse one batch (T, then T graphs) and return cover sizes."""
     nums = list(map(int, text.split()))
     if not nums:
         return ""
